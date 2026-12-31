@@ -2,41 +2,41 @@ NOTE: **these are jlcpcb part number , and sometime jlcpcb gives 2 components th
 
 ## Bill of Materials
 
-| # | Category | Part / Value | LCSC |
-| --- | --- | --- | --- |
-| 1 | MCU / Sensors | ESP32-C3-MINI-1U-N4 | C2911374 |
-| 2 | MCU / Sensors | BME690 | C42431867 |
-| 3 | MCU / Sensors | SGP41-D-R4 | C3659325 |
-| 4 | MCU / Sensors | SCD41-D-R2 | C3659294 |
-| 5 | Power | IP2312-4V35 | C605433 |
-| 6 | Power | Buck-Boost IC | C1849531 |
-| 7 | Power | Resettable fuse | C883128 |
-| 8 | Discrete | SS34 (Schottky diode) | C8678 |
-| 9 | Discrete | SS8050 (NPN transistor) | C2150 |
-| 10 | Discrete | Red LED | C2286 |
-| 11 | Connectors | USB connector | C165948 |
-| 12 | Connectors | SD card connector | C125615 |
-| 13 | Connectors | 18650 holder | C5249310 |
-| 14 | Connectors | 2x1 pin header | C124375 |
-| 15 | Connectors | 1x1 pin header | C81276 |
-| 16 | Capacitors | 0.1 µF | C14663 |
-| 17 | Capacitors | 1 µF | C15849 |
-| 18 | Capacitors | 10 µF | C96446 |
-| 19 | Capacitors | 22 µF | C45783 |
-| 20 | Inductors | 470 nH | C5441998 |
-| 21 | Inductors | 1 µH | C3002565 |
-| 22 | Inductors | 22 µH | C7461351 |
-| 23 | Resistors | 0.5 Ω | C25340 |
-| 24 | Resistors | 2 Ω | C22977 |
-| 25 | Resistors | 4.7 Ω (low-pass filter) | C131714 |
-| 26 | Resistors | 100 Ω | C22775 |
-| 27 | Resistors | 1 kΩ | C21190 |
-| 28 | Resistors | 2.2 kΩ | C4190 |
-| 29 | Resistors | 4.7 kΩ | C25900 |
-| 30 | Resistors | 5.1 kΩ | C23186 |
-| 31 | Resistors | 10 kΩ | C25804 |
-| 32 | Resistors | 47 kΩ | C25819 |
-| 33 | Resistors | 51 kΩ | C23196 |
-| 34 | Resistors | 91 kΩ | C325723 |
-| 35 | Resistors | 100 kΩ | C25803 |
-| 36 | Resistors | 511 kΩ | C23194 |
+| Part / Value | Category | LCSC |
+| --- | --- | --- |
+| ESP32-C3-MINI-1U-N4 | MCU / Sensors | C2911374 |
+| BME690 | MCU / Sensors | C42431867 |
+| SGP41-D-R4 | MCU / Sensors | C3659325 |
+| SCD41-D-R2 | MCU / Sensors | C3659294 |
+| IP2312-4V35 | Power | C605433 |
+| Buck-Boost IC | Power | C1849531 |
+| Resettable fuse | Power | C883128 |
+| SS34 (Schottky diode) | Discrete | C8678 |
+| SS8050 (NPN transistor) | Discrete | C2150 |
+| Red LED | Discrete | C2286 |
+| USB connector | Connectors | C165948 |
+| SD card connector | Connectors | C125615 |
+| 18650 holder | Connectors | C5249310 |
+| 2x1 pin header | Connectors | C124375 |
+| 1x1 pin header | Connectors | C81276 |
+| 0.1 µF | Capacitors | C14663 |
+| 1 µF | Capacitors | C15849 |
+| 10 µF | Capacitors | C96446 |
+| 22 µF | Capacitors | C45783 |
+| 470 nH | Inductors | C5441998 |
+| 1 µH | Inductors | C3002565 |
+| 22 µH | Inductors | C7461351 |
+| 0.5 Ω | Resistors | C25340 |
+| 2 Ω | Resistors | C22977 |
+| 4.7 Ω (low-pass filter) | Resistors | C131714 |
+| 100 Ω | Resistors | C22775 |
+| 1 kΩ | Resistors | C21190 |
+| 2.2 kΩ | Resistors | C4190 |
+| 4.7 kΩ | Resistors | C25900 |
+| 5.1 kΩ | Resistors | C23186 |
+| 10 kΩ | Resistors | C25804 |
+| 47 kΩ | Resistors | C25819 |
+| 51 kΩ | Resistors | C23196 |
+| 91 kΩ | Resistors | C325723 |
+| 100 kΩ | Resistors | C25803 |
+| 511 kΩ | Resistors | C23194 |
