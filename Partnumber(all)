@@ -4,6 +4,8 @@ because of this issue**
 
 
 
+## Bill of Materials (BOM)
+
 | # | Category | Part / Value | LCSC Part # |
 |---|---|---|---|
 | 1 | **ICs & Modules** | ESP32-C3-MINI-1U-N4 | C2911374 |
@@ -42,6 +44,3 @@ because of this issue**
 | 34 | | 91 kΩ | C325723 |
 | 35 | | 100 kΩ | C25803 |
 | 36 | | 511 kΩ | C23194 |
-34,,91 kΩ,C325723
-35,,100 kΩ,C25803
-36,,511 kΩ,C23194
