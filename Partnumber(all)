@@ -7,43 +7,40 @@ because of this issue**
 ## Bill of Materials
 
 | # | Category | Part / Value | LCSC |
-|---:|---|---|---|
-| 1 | MCU / Sensors | ESP32-C3-MINI-1U-N4 | [C2911374](https://lcsc.com/product-detail/C2911374.html) |
-| 2 | MCU / Sensors | BME690 | [C42431867](https://lcsc.com/product-detail/C42431867.html) |
-| 3 | MCU / Sensors | SGP41-D-R4 | [C3659325](https://lcsc.com/product-detail/C3659325.html) |
-| 4 | MCU / Sensors | SCD41-D-R2 | [C3659294](https://lcsc.com/product-detail/C3659294.html) |
-| 5 | Power | IP2312-4V35 | [C605433](https://lcsc.com/product-detail/C605433.html) |
-| 6 | Power | Buck-Boost IC | [C1849531](https://lcsc.com/product-detail/C1849531.html) |
-| 7 | Power | Resettable fuse | [C883128](https://lcsc.com/product-detail/C883128.html) |
-| 8 | Discrete | SS34 (Schottky diode) | [C8678](https://lcsc.com/product-detail/C8678.html) |
-| 9 | Discrete | SS8050 (NPN transistor) | [C2150](https://lcsc.com/product-detail/C2150.html) |
-| 10 | Discrete | Red LED | [C2286](https://lcsc.com/product-detail/C2286.html) |
-| 11 | Connectors | USB connector | [C165948](https://lcsc.com/product-detail/C165948.html) |
-| 12 | Connectors | SD card connector | [C125615](https://lcsc.com/product-detail/C125615.html) |
-| 13 | Connectors | 18650 holder | [C5249310](https://lcsc.com/product-detail/C5249310.html) |
-| 14 | Connectors | 2x1 pin header | [C124375](https://lcsc.com/product-detail/C124375.html) |
-| 15 | Connectors | 1x1 pin header | [C81276](https://lcsc.com/product-detail/C81276.html) |
-| 16 | Capacitors | 0.1 µF | [C14663](https://lcsc.com/product-detail/C14663.html) |
-| 17 | Capacitors | 1 µF | [C15849](https://lcsc.com/product-detail/C15849.html) |
-| 18 | Capacitors | 10 µF | [C96446](https://lcsc.com/product-detail/C96446.html) |
-| 19 | Capacitors | 22 µF | [C45783](https://lcsc.com/product-detail/C45783.html) |
-| 20 | Inductors | 470 nH | [C5441998](https://lcsc.com/product-detail/C5441998.html) |
-| 21 | Inductors | 1 µH | [C3002565](https://lcsc.com/product-detail/C3002565.html) |
-| 22 | Inductors | 22 µH | [C7461351](https://lcsc.com/product-detail/C7461351.html) |
-| 23 | Resistors | 0.5 Ω | [C25340](https://lcsc.com/product-detail/C25340.html) |
-| 24 | Resistors | 2 Ω | [C22977](https://lcsc.com/product-detail/C22977.html) |
-| 25 | Resistors | 4.7 Ω (low-pass filter) | [C131714](https://lcsc.com/product-detail/C131714.html) |
-| 26 | Resistors | 100 Ω | [C22775](https://lcsc.com/product-detail/C22775.html) |
-| 27 | Resistors | 1 kΩ | [C21190](https://lcsc.com/product-detail/C21190.html) |
-| 28 | Resistors | 2.2 kΩ | [C4190](https://lcsc.com/product-detail/C4190.html) |
-| 29 | Resistors | 4.7 kΩ | [C25900](https://lcsc.com/product-detail/C25900.html) |
-| 30 | Resistors | 5.1 kΩ | [C23186](https://lcsc.com/product-detail/C23186.html) |
-| 31 | Resistors | 10 kΩ | [C25804](https://lcsc.com/product-detail/C25804.html) |
-| 32 | Resistors | 47 kΩ | [C25819](https://lcsc.com/product-detail/C25819.html) |
-| 33 | Resistors | 51 kΩ | [C23196](https://lcsc.com/product-detail/C23196.html) |
-| 34 | Resistors | 91 kΩ | [C325723](https://lcsc.com/product-detail/C325723.html) |
-| 35 | Resistors | 100 kΩ | [C25803](https://lcsc.com/product-detail/C25803.html) |
-| 36 | Resistors | 511 kΩ | [C23194](https://lcsc.com/product-detail/C23194.html) |
-| 34 | | 91 kΩ | C325723 |
-| 35 | | 100 kΩ | C25803 |
-| 36 | | 511 kΩ | C23194 |
+| --- | --- | --- | --- |
+| 1 | MCU / Sensors | ESP32-C3-MINI-1U-N4 | C2911374 |
+| 2 | MCU / Sensors | BME690 | C42431867 |
+| 3 | MCU / Sensors | SGP41-D-R4 | C3659325 |
+| 4 | MCU / Sensors | SCD41-D-R2 | C3659294 |
+| 5 | Power | IP2312-4V35 | C605433 |
+| 6 | Power | Buck-Boost IC | C1849531 |
+| 7 | Power | Resettable fuse | C883128 |
+| 8 | Discrete | SS34 (Schottky diode) | C8678 |
+| 9 | Discrete | SS8050 (NPN transistor) | C2150 |
+| 10 | Discrete | Red LED | C2286 |
+| 11 | Connectors | USB connector | C165948 |
+| 12 | Connectors | SD card connector | C125615 |
+| 13 | Connectors | 18650 holder | C5249310 |
+| 14 | Connectors | 2x1 pin header | C124375 |
+| 15 | Connectors | 1x1 pin header | C81276 |
+| 16 | Capacitors | 0.1 µF | C14663 |
+| 17 | Capacitors | 1 µF | C15849 |
+| 18 | Capacitors | 10 µF | C96446 |
+| 19 | Capacitors | 22 µF | C45783 |
+| 20 | Inductors | 470 nH | C5441998 |
+| 21 | Inductors | 1 µH | C3002565 |
+| 22 | Inductors | 22 µH | C7461351 |
+| 23 | Resistors | 0.5 Ω | C25340 |
+| 24 | Resistors | 2 Ω | C22977 |
+| 25 | Resistors | 4.7 Ω (low-pass filter) | C131714 |
+| 26 | Resistors | 100 Ω | C22775 |
+| 27 | Resistors | 1 kΩ | C21190 |
+| 28 | Resistors | 2.2 kΩ | C4190 |
+| 29 | Resistors | 4.7 kΩ | C25900 |
+| 30 | Resistors | 5.1 kΩ | C23186 |
+| 31 | Resistors | 10 kΩ | C25804 |
+| 32 | Resistors | 47 kΩ | C25819 |
+| 33 | Resistors | 51 kΩ | C23196 |
+| 34 | Resistors | 91 kΩ | C325723 |
+| 35 | Resistors | 100 kΩ | C25803 |
+| 36 | Resistors | 511 kΩ | C23194 |
