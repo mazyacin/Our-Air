@@ -1,0 +1,41 @@
+NOTE : **these are jlcpcb part number , and sometime jlcpcb gives 2 components the same part number so if there is any confusion after searching for a component and getting another one its
+
+because of this issue**
+
+#,Category,Part / Value,LCSC Part #
+1,ICs & Modules,ESP32-C3-MINI-1U-N4,C2911374
+2,,BME690,C42431867
+3,,SGP41-D-R4,C3659325
+4,,SCD41-D-R2,C3659294
+5,,IP2312-4V35,C605433
+6,,Buck-Boost IC,C1849531
+7,Discrete / Semiconductors,SS34,C8678
+8,,SS8050,C2150
+9,,LED (Red),C2286
+10,Connectors & Holders,USB Connector,C165948
+11,,SD Card Connector,C125615
+12,,18650 Holder,C5249310
+13,,2x1 Pin Header,C124375
+14,,1x1 Pin Header,C81276
+15,Protection,Resettable Fuse,C883128
+16,Capacitors,0.1 µF,C14663
+17,,1 µF,C15849
+18,,10 µF,C96446
+19,,22 µF,C45783
+20,Inductors,470 nH,C5441998
+21,,1 µH,C3002565
+22,,22 µH,C7461351
+23,Resistors,0.5 Ω,C25340
+24,,2 Ω,C22977
+25,,4.7 Ω,C131714
+26,,100 Ω,C22775
+27,,1 kΩ,C21190
+28,,2.2 kΩ,C4190
+29,,4.7 kΩ,C25900
+30,,5.1 kΩ,C23186
+31,,10 kΩ,C25804
+32,,47 kΩ,C25819
+33,,51 kΩ,C23196
+34,,91 kΩ,C325723
+35,,100 kΩ,C25803
+36,,511 kΩ,C23194
